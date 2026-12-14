@@ -2,10 +2,10 @@
 title: "Yoann LAFON"
 name: "Yoann LAFON"
 collection: peoples
-image: 
+image:  Yoann Lafon.jpg
 permalink: /people/franck_picard
 position: "Coordinator"
-github: "https://yoannlafon.github.io"
+github: 
 googlescholar: 
 ---
 
