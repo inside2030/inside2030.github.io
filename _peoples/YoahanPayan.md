@@ -3,7 +3,7 @@ title: "Yohan PAYAN"
 name: "Yohan PAYAN"
 collection: peoples
 permalink: 
-image: 
+image: Yohan Payan.jpg
 position: "Research director"
 website: 
 github: 
