@@ -2,7 +2,7 @@
 title: "Maximilien CHOLLET"
 name: "Maximilien CHOLLET"
 collection: peoples
-image: 
+image: Maximilien Chollet.jpeg
 permalink: 
 position: "Biomechanics lab manager"
 website: 
