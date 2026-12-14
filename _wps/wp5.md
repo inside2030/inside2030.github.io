@@ -3,7 +3,7 @@ wpnum: 5
 title: "WP5: Credility"
 collection: wps
 permalink: /wps/wp5
-image: slide_wp5.png
+image: WP5 image.png
 ---
 
 
