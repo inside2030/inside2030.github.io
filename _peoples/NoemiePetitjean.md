@@ -2,7 +2,7 @@
 title: "Noémie PETITJEAN"
 name: Noémie PETITJEAN
 collection: peoples
-Image: Noemie petitjean.png
+image: Noemie petitjean.png
 permalink: 
 position: 
 ---
