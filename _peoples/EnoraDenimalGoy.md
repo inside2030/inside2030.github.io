@@ -3,6 +3,7 @@ title: "Enora DENIMAL GOY"
 name: "Enora DENIMAL GOY"
 collection: peoples
 permalink: 
+Image: Enora Denimal Goy.png
 position: "Research Scientist"
 website:
 ---
