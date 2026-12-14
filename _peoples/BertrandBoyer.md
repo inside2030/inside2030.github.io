@@ -3,6 +3,7 @@ title: "Bertrand BOYER"
 name: "Bertrand BOYER"
 collection: peoples
 permalink: 
+Image: Bertrand Boyer.jpg
 position: "Orthopedic surgeon"
 website: 
 ---
