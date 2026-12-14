@@ -3,7 +3,7 @@ title: "Laurence CHEZE"
 name: "Laurence CHEZE"
 collection: peoples
 permalink: 
-Image: Laurence Cheze.png
+image: Laurence Cheze.png
 position: "Professor"
 ---
 
