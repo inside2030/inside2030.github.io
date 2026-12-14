@@ -2,7 +2,7 @@
 title: "Hélène FOLLET"
 name: "Hélèné FOLLET"
 collection: peoples
-Image: Hélène Follet.jpeg
+image: Hélène Follet.jpeg
 permalink: 
 position: "Senior Research Scientist"
 ---
