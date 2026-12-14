@@ -3,7 +3,7 @@ title: "Antoine PERRIER"
 name: "Antoine PERRIER"
 collection: peoples
 permalink: 
-image: 
+image: Antoine Perrier.jpeg
 position: "Scientist director"
 github: 
 orcid:
