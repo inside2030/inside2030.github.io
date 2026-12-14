@@ -2,7 +2,7 @@
 title: "Antoine VISTE"
 name: "Antoine VISTE"
 collection: peoples
-Image: Viste A.jpg
+image: Viste A.jpg
 permalink:
 position: "Orthopedic Surgeon"
 ---
