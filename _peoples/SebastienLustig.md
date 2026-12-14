@@ -2,7 +2,7 @@
 title: "Sébastien Lustig"
 name: "Sébastien Lustig"
 collection: peoples
-image: 
+image: Sébastien Lustig.png
 permalink: 
 position: "Orthopedic surgeon"
 website: 
