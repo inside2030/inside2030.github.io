@@ -2,7 +2,7 @@
 title: "Nicola HAGEMEISTER"
 name: "Nicola HAGEMEISTER"
 collection: peoples
-image: 
+image: Nicola Hagemeister.png
 permalink: 
 position: "Professor"
 website: 
