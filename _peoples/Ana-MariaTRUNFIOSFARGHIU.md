@@ -2,6 +2,7 @@
 title: "Ana-Maria TRUNFIO SFARGHIU"
 name: "Ana-Maria TRUNFIO SFARGHI"
 collection: peoples
+Image: Ana-Maria Trunfio-Sfarghiu.jpeg
 permalink: 
 position: 
 orcid: 
