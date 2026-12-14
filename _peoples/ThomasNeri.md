@@ -2,7 +2,7 @@
 title: "Thomas NERI"
 name: "Thomas NERI"
 collection: peoples
-Image: TN white (1).png
+image: TN white (1).png
 permalink: 
 position: Orthopedic surgeon"
 website:
